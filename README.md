@@ -9,9 +9,11 @@ A full-stack MERN platform helping Indian Armed Forces veterans transition into 
 - **Live Frontend Web App (Vercel):** https://ex-servicemen-skill-certification-c.vercel.app
 - **Live Backend REST API (Render):** https://veersetu-exservicemen-api.onrender.com (Health check: `https://veersetu-exservicemen-api.onrender.com/api/health`)
 - **GitHub Repository:** https://github.com/thakurji12034-pixel/Ex-Servicemen-Skill-Certification-Civilian-Job-Transition-Portal
-- **Detailed Project Report (PDF):** https://github.com/thakurji12034-pixel/Ex-Servicemen-Skill-Certification-Civilian-Job-Transition-Portal/blob/main/docs/report/ExServicemen_Project_Report.pdf
-- **Detailed Project Report (DOCX):** https://github.com/thakurji12034-pixel/Ex-Servicemen-Skill-Certification-Civilian-Job-Transition-Portal/blob/main/docs/report/ExServicemen_Project_Report.docx
-- **Walkthrough Explanation Video (MP4):** https://github.com/thakurji12034-pixel/Ex-Servicemen-Skill-Certification-Civilian-Job-Transition-Portal/blob/main/docs/demo/ExServicemen_Project_Explanation.mp4
+- **Detailed Project Report (PDF):** https://github.com/thakurji12034-pixel/Ex-Servicemen-Skill-Certification-Civilian-Job-Transition-Portal/raw/main/docs/report/ExServicemen_Project_Report.pdf
+- **Detailed Project Report (DOCX):** https://github.com/thakurji12034-pixel/Ex-Servicemen-Skill-Certification-Civilian-Job-Transition-Portal/raw/main/docs/report/ExServicemen_Project_Report.docx
+- **Walkthrough Explanation Video (MP4):** https://github.com/thakurji12034-pixel/Ex-Servicemen-Skill-Certification-Civilian-Job-Transition-Portal/raw/main/docs/demo/ExServicemen_Project_Explanation.mp4
+- **Internship Experience & Feedback Video (MP4):** https://github.com/thakurji12034-pixel/Ex-Servicemen-Skill-Certification-Civilian-Job-Transition-Portal/raw/main/docs/demo/ExServicemen_Internship_Experience_and_Feedback.mp4
+- **Copy-Ready Submission Links Index:** [`PROJECT_LINKS.md`](./PROJECT_LINKS.md)
 
 ---
 
@@ -89,6 +91,7 @@ npm run dev
 - [Verified Data Sources Catalog](./docs/DATA_SOURCES.md)
 - [Detailed Project Report (PDF)](./docs/report/ExServicemen_Project_Report.pdf) & [Word Document (DOCX)](./docs/report/ExServicemen_Project_Report.docx)
 - [Project Walkthrough Video (MP4)](./docs/demo/ExServicemen_Project_Explanation.mp4)
+- [Internship Experience & Feedback Video (MP4)](./docs/demo/ExServicemen_Internship_Experience_and_Feedback.mp4)
 
 ### Key Screenshots & Diagrams
 - [Landing Page & Sources](./docs/report/images/fig_home.png)
